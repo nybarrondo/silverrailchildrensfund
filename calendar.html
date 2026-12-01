@@ -265,7 +265,10 @@ var byDay={};
 EV.forEach(function(ev,i){ev.id=i;var a=Array.isArray(ev.d)?ev.d:[ev.d,ev.d];var s=parse(a[0]),e=parse(a[1]);for(var x=new Date(s);x<=e;x.setDate(x.getDate()+1)){var k=key(x);(byDay[k]=byDay[k]||[]).push(ev);}});
 var on={};Object.keys(CATS).forEach(function(c){on[c]=true});
 var first=parse('2026-10-01'),last=parse('2026-12-01');
-var cur=new Date(today.getFullYear(),today.getMonth(),1);if(cur<first)cur=new Date(first);if(cur>last)cur=new Date(last);
+var cur=new Date(today.getFullYear(),today.getMonth(),1);
+// optional deep link: calendar.html?m=2026-11 opens on that month
+var mq=/[?&]m=(\d{4})-(\d{1,2})(?:&|$)/.exec(location.search);if(mq&&+mq[2]>=1&&+mq[2]<=12)cur=new Date(+mq[1],+mq[2]-1,1);
+if(cur<first)cur=new Date(first);if(cur>last)cur=new Date(last);
 var sel=null,view='month';
 function $(id){return document.getElementById(id)}
 function evs(k){return (byDay[k]||[]).filter(function(e){return on[e.cat]})}
