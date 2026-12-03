@@ -153,12 +153,12 @@ footer.sf .sf-legal a{color:var(--ink-2)}
 <section id="lego-camp-dec9" style="padding:36px 0 0;border:0">
   <div class="wrap">
     <div class="event">
-      <img src="assets/lego-camp-dec9-square.png" alt="LEGO Robotics Camp for Silver Rail kids, Wednesday December 9, 1:30 to 4:30 pm at Sylvan Learning, 2150 NE Studio Rd, Bend">
+      <img src="assets/lego-camp-dec9-square.png" data-event="lego-camp-dec9" data-wl-src="assets/lego-camp-dec9-square-waitlist.png" alt="LEGO Robotics Camp for Silver Rail kids, Wednesday December 9, 1:30 to 4:30 pm at Sylvan Learning, 2150 NE Studio Rd, Bend">
       <div>
         <div class="eyebrow">Wednesday, Dec 9 · 1:30–4:30 pm · Sylvan Learning, NE Studio Rd · grades K–5 · free</div>
         <h2 style="margin-bottom:.3em">LEGO Robotics Camp.</h2>
-        <p>Kids team up with a buddy, build a robot out of LEGO bricks, then program it to move. A drop-off afternoon just for Silver Rail kids, at Sylvan's NE Studio Rd center. Spaces are limited, so sign up soon.</p>
-        <p style="margin:0"><a class="btn" href="lego-camp-dec9.html#register">Save your child's spot</a> &nbsp; <a href="lego-camp-dec9.html" style="font-weight:600">Details →</a></p>
+        <p>Kids team up with a buddy, build a robot out of LEGO bricks, then program it to move. A drop-off afternoon just for Silver Rail kids, at Sylvan's NE Studio Rd center. <span data-event="lego-camp-dec9" data-wl-text="This camp is full. You can still join the waitlist.">20 spots, so sign up soon.</span></p>
+        <p style="margin:0"><a class="btn" href="lego-camp-dec9.html#register" data-event="lego-camp-dec9" data-wl-text="Join the waitlist">Save your child's spot</a> &nbsp; <a href="lego-camp-dec9.html" style="font-weight:600">Details →</a></p>
       </div>
     </div>
   </div>
@@ -238,6 +238,20 @@ footer.sf .sf-legal a{color:var(--ink-2)}
         <h2 style="margin-bottom:.3em">Ninja Night at Free Spirit.</h2>
         <p>A drop-off ninja night for Silver Rail kids over winter break. Sign-up opens soon.</p>
         <p style="margin:0"><a href="calendar.html" style="font-weight:600">See the calendar →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lego-camp-dec28" style="padding:36px 0 0;border:0">
+  <div class="wrap">
+    <div class="event">
+      <img src="assets/lego-camp-dec28-square.png" data-event="lego-camp-dec28" data-wl-src="assets/lego-camp-dec28-square-waitlist.png" alt="LEGO Robotics Day for Silver Rail kids, Monday December 28, 9:30 am to 2:30 pm at Sylvan Learning, 2754 NW Crossing Dr, Bend">
+      <div>
+        <div class="eyebrow">Monday, Dec 28 · 9:30 am–2:30 pm · Sylvan Learning, NW Crossing · grades K–5 · free</div>
+        <h2 style="margin-bottom:.3em">LEGO Robotics Day.</h2>
+        <p>A winter break day camp just for Silver Rail kids. Kids team up with a buddy, build a robot out of LEGO bricks, then program it to move. Drop-off, with lunch. <span data-event="lego-camp-dec28" data-wl-text="This camp is full. You can still join the waitlist.">20 spots, so sign up soon.</span></p>
+        <p style="margin:0"><a class="btn" href="lego-camp-dec28.html#register" data-event="lego-camp-dec28" data-wl-text="Join the waitlist">Save your child's spot</a> &nbsp; <a href="lego-camp-dec28.html" style="font-weight:600">Details →</a></p>
       </div>
     </div>
   </div>
@@ -455,6 +469,7 @@ footer.sf .sf-legal a{color:var(--ink-2)}
         <strong>For families</strong>
         <a href="parents.html">Register your child</a>
         <a href="lego-camp-dec9.html">LEGO Robotics Camp (Dec 9)</a>
+        <a href="lego-camp-dec28.html">LEGO Robotics Day (Dec 28)</a>
         <a href="kids-night-out-tula.html">Kids Night Out at Tula (Dec 11)</a>
         <a href="ice-skating.html">Family Ice Skating (Dec 12)</a>
         <a href="winter-break-camp-tula.html">Winter Break Camp at Tula (Dec 23)</a>
@@ -548,5 +563,6 @@ footer.sf .sf-legal a{color:var(--ink-2)}
 </script>
 <script>document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector("header").classList.remove("open")));</script>
 <script src="/assets/newsletter.js" defer></script>
+<script src="assets/event-status.js" defer></script>
 </body>
 </html>
