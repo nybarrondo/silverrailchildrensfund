@@ -124,6 +124,27 @@ dd{margin:4px 0 0;color:var(--ink-2)}
 .sofar ul{margin:0;padding-left:18px;color:var(--ink-2)}
 .sofar li{margin:6px 0}
 .sofar small{display:block;margin-top:10px;color:var(--ink-2)}
+.sofar-sub{margin:-4px 0 12px;font-size:.85rem;color:var(--ink-2)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:78px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule);font-size:.95rem;line-height:1.45}
+.tl li:last-child{border-bottom:0}
+.tl .d,.press .d{font-weight:700;color:var(--pine);font-size:.82rem;white-space:nowrap}
+.tl .t{color:var(--ink)}
+.tl .t a,.press a{color:var(--ink);text-decoration-color:var(--lav);text-underline-offset:3px}
+.tl .tag{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--paper-2);color:var(--ink-2);white-space:nowrap}
+.tl .tag-healing{background:#EDE7F8;color:var(--pine-2)}
+.tl .tag-relief,.tl .tag-childcare{background:#FBEFD6;color:#7a5418}
+.tl .tag-record,.tl .tag-advocacy{background:#E7EFEA;color:#2f5a44}
+.tl-month{margin:16px 0 2px;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.sofar details.more{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px}
+.sofar summary{cursor:pointer;font-weight:600;color:var(--pine);list-style:none;display:flex;align-items:center;gap:8px}
+.sofar summary::-webkit-details-marker{display:none}
+.sofar summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--paper-2);font-weight:700}
+.sofar details[open] summary::before{content:"−"}
+.press{list-style:none;margin:8px 0 0;padding:0}
+.press li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:.92rem;line-height:1.4}
+.press li:last-child{border-bottom:0}
+@media(max-width:520px){.tl li{grid-template-columns:64px 1fr}.tl .tag{display:none}.press li{grid-template-columns:64px 1fr}}
 .badge-wrap{display:grid;gap:28px;grid-template-columns:1fr 1.4fr;align-items:center;margin-top:40px;background:var(--paper-2);border-radius:16px;padding:28px}
 @media(max-width:720px){.badge-wrap{grid-template-columns:1fr}}
 .badge{background:#fff;border:2px solid var(--pine);border-radius:14px;padding:22px;text-align:center;box-shadow:0 8px 24px rgba(91,63,147,.12)}
@@ -681,41 +702,53 @@ footer.sf .sf-legal a{color:var(--ink-2)}
       </table>
     </div>
       <div class="sofar">
-        <h3>What's happened so far</h3>
-        <ul>
-          <li>Oct 22 — Silver Rail Kids Fun Fund launched on GoFundMe</li>
-          <li>Oct 23 — Silver Rail Children's Fund incorporated in Oregon; Tax ID issued</li>
-          <li>Oct 25 — <a href="https://ktvz.com/central-oregon-strong/2026/10/25/silver-rail-parents-launch-nonprofit-offering-support-for-students-who-survived-tragedy/" target="_blank" rel="noopener">KTVZ: Silver Rail parents launch nonprofit offering support for students who survived tragedy</a></li>
-          <li>Oct 26 — <a href="https://www.centraloregondaily.com/news/silver_rail/silver-rail-parents-launch-fundraiser-for-kids-after-bend-school-shooting/article_2acdb4eb-1e67-42cd-9d37-42c930561763.html" target="_blank" rel="noopener">Central Oregon Daily: Silver Rail parents start fund to pay for activities as kids remain out of school</a></li>
-          <li>Oct 26 — <a href="https://www.kptv.com/2026/10/27/parent-led-nonprofit-launches-fund-support-children-affected-by-silver-rail-tragedy/" target="_blank" rel="noopener">KPTV (Portland): Parent-led nonprofit launches fund to support children affected by Silver Rail tragedy</a></li>
-          <li>Oct 28 — <a href="https://www.aol.com/articles/silver-rail-parents-bend-built-190000000.html" target="_blank" rel="noopener">AOL (via Parent Diaries): Silver Rail parents in Bend built a fund for the children who survived</a></li>
-          <li>Oct 28 — <a href="https://www.kiro7.com/news/local/silver-rail-elementary-parents-launch-non-profit-following-mass-shooting/XUXCPMVJAVGX3IN5WSK7X4KZOA/" target="_blank" rel="noopener">KIRO 7 (Seattle): New nonprofit aims to provide experiences and scholarships for Silver Rail survivors</a></li>
-          <li>Oct 28 — <a href="https://www.centraloregondaily.com/news/silver_rail/silver-rail-parent-launches-childrens-fund-nonprofit-after-bend-school-shooting/article_137805fd-436f-40f3-ac95-cfee14e9983d.html" target="_blank" rel="noopener">Central Oregon Daily: "Kids deserve to be kids": Silver Rail mom launches nonprofit so kids can heal through play</a></li>
-          <li>Oct 28–31 — <a href="pumpkin-patch.html">Pumpkin Patch Days</a>: DD Ranch Wed 1–5, Thu–Fri 11–5, Sat 11–3 (all full) (sponsored by Midtown Yacht Club); Smith Rock Ranch Thu 1–6 (in-kind)</li>
-          <li>Oct 29 — <a href="https://ktvz.com/central-oregon-strong/2026/10/29/central-oregon-strong-silver-rail-childrens-fund-hosts-free-pumpkin-patch-trip-for-students/" target="_blank" rel="noopener">KTVZ: Silver Rail Children's Fund hosts free pumpkin patch trip for students</a></li>
-          <li>Oct 30 — <a href="past-events.html#volleyball">Free volleyball clinic</a> for 2nd–5th graders at The Bridges Gym, donated by Coach Lisa Altick (18 kids, 11 from Silver Rail)</li>
-          <li>Oct 30 — <a href="past-events.html#pizza-day">Pizza Day at Deschutes Brewery</a> with Whimsy with Purpose (more than 75 from Silver Rail, with Deschutes County counselors on site)</li>
-          <li>Oct 31 — <a href="https://bendbulletin.com/2026/10/31/how-silver-rail-families-are-managing-while-school-is-closed/" target="_blank" rel="noopener">The Bulletin: Silver Rail families try to stick together</a></li>
-          <li>Oct 26 — <a href="https://cascadebusnews.com/silver-rail-parents-launch-nonprofit-for-the-children-who-walked-out-of-the-school-on-october-15/" target="_blank" rel="noopener">Cascade Business News: Silver Rail parents launch nonprofit for the children who walked out of the school on October 15</a></li>
-          <li>Nov 2 — <a href="past-events.html#governor-meeting">Meeting with Governor Kotek's office</a>, with <a href="past-events.html#little-gym">free childcare at The Little Gym</a> for families</li>
-          <li>Nov 4 — <a href="past-events.html#pizza-day-nov4">Pizza Day at Deschutes Brewery</a> with Whimsy with Purpose</li>
-          <li>Nov 6 — <a href="past-events.html#play-theory">2nd Grade Play Day at Play Theory Cafe</a></li>
-          <li>Nov 9 — <a href="past-events.html#play-theory">Kindergarten and 1st grade Play Days at Play Theory Cafe</a></li>
-          <li>Nov 6 — <a href="past-events.html#kids-night-out">Kids Night Out at Mountain Air</a></li>
-          <li>Nov 7 — Helped a Silver Rail family with a last-minute move: the fund paid movers and a truck, and parents and neighbors pitched in</li>
-          <li>Nov 10 — <a href="past-events.html#cards-for-teachers">Cards for our teachers at Kefi</a></li>
-          <li>Nov 11 — <a href="past-events.html#coga-veterans-day">Veterans Day Camp at COGA</a></li>
-          <li>Nov 11 — <a href="past-events.html#teacher-flowers">Flowers for your teacher at Flowers by Eryn</a> — more than 80 Silver Rail kids made flowers and messages of hope for their teachers and staff, with comfort dogs and Deschutes County counselors on site</li>
-          <li>Nov 12 — <a href="past-events.html#teacher-flowers">Flowers for your teacher, second session</a></li>
-          <li>Nov 14 — <a href="past-events.html#fill-your-tank">Fill Your Bellies and Your Tanks</a>: gas and dinner for Silver Rail families, teachers and staff</li>
-          <li>Nov 15 — <a href="https://www.cnn.com/2026/11/15/us/bend-oregon-silver-rail-elementary-return" target="_blank" rel="noopener">CNN: Silver Rail families return to reclaim their school</a></li>
-          <li>Nov 13 to 15 — <a href="tempest.html">The Tempest at BEAT Children's Theatre</a>, tickets paid for by the fund in partnership with BEAT</li>
-          <li>Nov 9 to Dec 18 (open) — <a href="healing-reins.html">Weekly horsemanship groups at Healing Reins</a>, Tumalo, groups of 8, free for Silver Rail kids</li>
-          <li>Nov 18 (full) — <a href="nutcracker.html">Nutcracker! Magical Christmas Ballet at the Tower Theatre</a>, 7 pm, prime seats, after-show Q&amp;A, ornament for every attendee</li>
-          <li>Dec 7 — Registered with the Oregon Department of Justice, Charitable Activities Section, <a href="docs/oregon-doj-charity-registration-letter.pdf">Registration No. 73539</a></li>
-          <li>Next — bylaws signed and posted; bank account</li>
-        </ul>
-        <small>Updated as things happen. <a href="#ledger">Read the latest ledger.</a></small>
+        <h3>What’s happened so far</h3>
+        <p class="sofar-sub">Newest first. Updated as things happen.</p>
+        <ol class="tl">
+          <li><span class="d">Dec 13</span><span class="t"><a href="#ledger">Financial report updated</a> through December 13</span><span class="tag tag-record">Record</span></li>
+          <li><span class="d">Dec 12</span><span class="t"><a href="ice-skating.html">Holiday gathering and family skating</a> at Seventh Mountain, with therapists, psychologists and therapy dogs on site</span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Dec 7</span><span class="t">Registered with the Oregon DOJ Charitable Activities Section, <a href="docs/oregon-doj-charity-registration-letter.pdf">No. 73539</a></span><span class="tag tag-record">Record</span></li>
+          <li><span class="d">Nov 18</span><span class="t"><a href="nutcracker.html">The Nutcracker at the Tower Theatre</a> for children, families, teachers and staff</span><span class="tag tag-joy">Joy</span></li>
+          <li><span class="d">Nov 14</span><span class="t"><a href="past-events.html#fill-your-tank">Fill Your Bellies and Your Tanks</a>: gas and dinner for families, teachers and staff</span><span class="tag tag-relief">Relief</span></li>
+          <li><span class="d">Nov 13–15</span><span class="t"><a href="tempest.html">The Tempest at BEAT Children’s Theatre</a>, tickets paid by the fund</span><span class="tag tag-joy">Joy</span></li>
+        </ol>
+        <details class="more">
+          <summary>Show the full timeline</summary>
+          <p class="tl-month">November</p>
+          <ol class="tl">
+          <li><span class="d">Nov 11–12</span><span class="t"><a href="past-events.html#teacher-flowers">Flowers for your teacher</a>: more than 80 kids made flowers and notes of hope, with counselors and comfort dogs</span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Nov 11</span><span class="t"><a href="past-events.html#coga-veterans-day">Veterans Day camp at COGA</a></span><span class="tag tag-childcare">Childcare</span></li>
+          <li><span class="d">Nov 10</span><span class="t"><a href="past-events.html#cards-for-teachers">Cards for our teachers at Kefi</a></span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Nov 9</span><span class="t"><a href="healing-reins.html">Weekly horsemanship groups at Healing Reins</a> begin, through Dec 18</span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Nov 7</span><span class="t">Helped a family with a last-minute move: movers and a truck, with neighbors pitching in</span><span class="tag tag-relief">Relief</span></li>
+          <li><span class="d">Nov 6–9</span><span class="t"><a href="past-events.html#play-theory">Play days at Play Theory Cafe</a> for kindergarten, 1st and 2nd grade</span><span class="tag tag-childcare">Childcare</span></li>
+          <li><span class="d">Nov 6</span><span class="t"><a href="past-events.html#kids-night-out">Kids Night Out at Mountain Air</a></span><span class="tag tag-childcare">Childcare</span></li>
+          <li><span class="d">Nov 4</span><span class="t"><a href="past-events.html#pizza-day-nov4">Pizza Day at Deschutes Brewery</a> with Whimsy with Purpose</span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Nov 2</span><span class="t"><a href="past-events.html#governor-meeting">Met with Governor Kotek’s office</a>, with <a href="past-events.html#little-gym">free childcare at The Little Gym</a></span><span class="tag tag-advocacy">Advocacy</span></li>
+          </ol>
+          <p class="tl-month">October</p>
+          <ol class="tl">
+          <li><span class="d">Oct 30</span><span class="t"><a href="past-events.html#pizza-day">Pizza Day at Deschutes Brewery</a> with county counselors on site, and a <a href="past-events.html#volleyball">free volleyball clinic</a></span><span class="tag tag-healing">Healing</span></li>
+          <li><span class="d">Oct 28–31</span><span class="t"><a href="pumpkin-patch.html">Pumpkin Patch Days</a> at DD Ranch and Smith Rock Ranch</span><span class="tag tag-joy">Joy</span></li>
+          <li><span class="d">Oct 23</span><span class="t">Incorporated in Oregon; federal Tax ID issued</span><span class="tag tag-record">Record</span></li>
+          <li><span class="d">Oct 22</span><span class="t">Silver Rail Kids Fun Fund launched</span><span class="tag tag-record">Record</span></li>
+          </ol>
+        </details>
+        <details class="more">
+          <summary>In the news (10 stories)</summary>
+          <ul class="press">
+            <li><span class="d">Nov 15</span><a href="https://www.cnn.com/2026/11/15/us/bend-oregon-silver-rail-elementary-return" target="_blank" rel="noopener"><b>CNN</b> · Silver Rail families return to reclaim their school</a></li>
+            <li><span class="d">Oct 31</span><a href="https://bendbulletin.com/2026/10/31/how-silver-rail-families-are-managing-while-school-is-closed/" target="_blank" rel="noopener"><b>The Bulletin</b> · Silver Rail families try to stick together</a></li>
+            <li><span class="d">Oct 29</span><a href="https://ktvz.com/central-oregon-strong/2026/10/29/central-oregon-strong-silver-rail-childrens-fund-hosts-free-pumpkin-patch-trip-for-students/" target="_blank" rel="noopener"><b>KTVZ</b> · Fund hosts free pumpkin patch trip for students</a></li>
+            <li><span class="d">Oct 28</span><a href="https://www.centraloregondaily.com/news/silver_rail/silver-rail-parent-launches-childrens-fund-nonprofit-after-bend-school-shooting/article_137805fd-436f-40f3-ac95-cfee14e9983d.html" target="_blank" rel="noopener"><b>Central Oregon Daily</b> · “Kids deserve to be kids”</a></li>
+            <li><span class="d">Oct 28</span><a href="https://www.kiro7.com/news/local/silver-rail-elementary-parents-launch-non-profit-following-mass-shooting/XUXCPMVJAVGX3IN5WSK7X4KZOA/" target="_blank" rel="noopener"><b>KIRO 7 Seattle</b> · New nonprofit for Silver Rail survivors</a></li>
+            <li><span class="d">Oct 28</span><a href="https://www.aol.com/articles/silver-rail-parents-bend-built-190000000.html" target="_blank" rel="noopener"><b>AOL</b> · Silver Rail parents built a fund for the children who survived</a></li>
+            <li><span class="d">Oct 26</span><a href="https://www.kptv.com/2026/10/27/parent-led-nonprofit-launches-fund-support-children-affected-by-silver-rail-tragedy/" target="_blank" rel="noopener"><b>KPTV Portland</b> · Nonprofit launches fund for children affected</a></li>
+            <li><span class="d">Oct 26</span><a href="https://www.centraloregondaily.com/news/silver_rail/silver-rail-parents-launch-fundraiser-for-kids-after-bend-school-shooting/article_2acdb4eb-1e67-42cd-9d37-42c930561763.html" target="_blank" rel="noopener"><b>Central Oregon Daily</b> · Parents start fund for activities while school is out</a></li>
+            <li><span class="d">Oct 26</span><a href="https://cascadebusnews.com/silver-rail-parents-launch-nonprofit-for-the-children-who-walked-out-of-the-school-on-october-15/" target="_blank" rel="noopener"><b>Cascade Business News</b> · Nonprofit for the children who walked out on October 15</a></li>
+            <li><span class="d">Oct 25</span><a href="https://ktvz.com/central-oregon-strong/2026/10/25/silver-rail-parents-launch-nonprofit-offering-support-for-students-who-survived-tragedy/" target="_blank" rel="noopener"><b>KTVZ</b> · Parents launch nonprofit for students who survived</a></li>
+          </ul>
+        </details>
       </div>
     </div>
   </div>
