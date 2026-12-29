@@ -33,5 +33,15 @@
     "cap": 6,
     "kids": 0,
     "status": "open"
+  },
+  "little-gym-dec30": {
+    "cap": 16,
+    "kids": 0,
+    "status": "open"
+  },
+  "little-gym-dec31": {
+    "cap": 15,
+    "kids": 0,
+    "status": "open"
   }
 }
